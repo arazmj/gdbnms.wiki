@@ -1,4 +1,4 @@
-*** Disconnected by Node
+## Disconnected by Node
 ```
 MATCH (d)
 WHERE d.name <> 'Gateway 2'
