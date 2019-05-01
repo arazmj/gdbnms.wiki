@@ -58,6 +58,6 @@ RETURN algo.asNode(nodeId).name AS node, setId AS partitionId
 |Port 2|13.0|
 |Port 3|13.0|
 |Branch 1|13.0|
-|Switch| 2|5.0
+|Switch 2|5.0|
 
 ## Disconnected by edge
