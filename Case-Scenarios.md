@@ -1,15 +1,21 @@
 ## Disconnected by Node
 
 The initial graph is a simple two branch graph.
+```
+MATCH (d)
+RETURN d
+```
+
 ![](https://raw.githubusercontent.com/arazmj/gdbnms/master/img/connected.png)
-Let's assume that we have disconnected a node named 'Gateway', the query for the resulting graph can be written as 
+
+Let's assume that we have disconnected a node named 'Gateway 2', the query for the resulting graph can be written as 
 ```
 MATCH (d)
 WHERE d.name <> 'Gateway 2'
 RETURN d
 ```
 
-
+![](https://raw.githubusercontent.com/arazmj/gdbnms/master/img/disconnected.png)
 
 ```
 CALL algo.unionFind.stream(
