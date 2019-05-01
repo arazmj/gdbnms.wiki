@@ -19,6 +19,8 @@ RETURN d
 
 
 UnionFind algorithm can be used to find out about each partition with unique id assigned to it using the following query.
+
+> In order to use algo.unionFind you need to install neo4j-graph-algorithms plugin https://github.com/neo4j-contrib
 ```
 CALL algo.unionFind.stream(
 "MATCH (p) WHERE p.name <> 'Gateway 2' RETURN id(p) as id",
