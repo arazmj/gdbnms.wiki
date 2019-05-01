@@ -1,5 +1,7 @@
 ## Disconnected by Node
 
+The initial graph is a simple two branch graph.
+![](https://raw.githubusercontent.com/arazmj/gdbnms/master/img/connected.png)
 Let's assume that we have disconnected a node named 'Gateway', the query for the resulting graph can be written as 
 ```
 MATCH (d)
