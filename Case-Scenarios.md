@@ -26,7 +26,7 @@ CALL algo.unionFind.stream(
 YIELD nodeId,setId
 RETURN algo.asNode(nodeId).name AS node, setId AS partitionId
 ```
-
+The result is a table of of node information and the unique partition id after the node, 'Gateway 2' is disconnected
 |node|partition id|
 |--|--|
 |Port 1|5.0|
