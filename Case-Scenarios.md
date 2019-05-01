@@ -17,6 +17,8 @@ RETURN d
 
 ![](https://raw.githubusercontent.com/arazmj/gdbnms/master/img/disconnected.png)
 
+
+UnionFind algorithm can be used to find out about each partition with unique id assigned to it using the following query.
 ```
 CALL algo.unionFind.stream(
 "MATCH (p) WHERE p.name <> 'Gateway 2' RETURN id(p) as id",
