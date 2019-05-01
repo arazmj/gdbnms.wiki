@@ -19,6 +19,7 @@ RETURN algo.asNode(nodeId).id AS user, setId
 ```
 
 |user|setId|
+|--|--|
 |Port 1|5.0|
 |Port 2|5.0|
 |Port 3|5.0|
