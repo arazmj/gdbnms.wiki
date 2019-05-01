@@ -62,5 +62,3 @@ The result is a table of of node information and the unique partition id after t
 |Port 3|13.0|
 |Branch 1|13.0|
 |Switch 2|5.0|
-
-## Disconnected by edge
