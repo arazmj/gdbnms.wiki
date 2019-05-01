@@ -14,11 +14,10 @@ CALL algo.unionFind.stream(
 "MATCH (p) WHERE p.name <> 'Gateway 2' RETURN id(p) as id",
 'MATCH (p1)-[f]->(p2) RETURN id(p1) as source, id(p2) as target', {graph:'cypher'})
 YIELD nodeId,setId
-RETURN algo.asNode(nodeId).id AS user, setId
-
+RETURN algo.asNode(nodeId).name AS node, setId AS partitionId
 ```
 
-|user|setId|
+|node|partition id|
 |--|--|
 |Port 1|5.0|
 |Port 2|5.0|
